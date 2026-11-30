@@ -1,0 +1,17 @@
+flowchart TD
+    A[Customer] --> B[Streamlit UI]
+    B --> C[Security Filter M12]
+    C --> D[Prompt Chain M6]
+    D --> E[Few-shot Examples M3]
+    E --> F[RAG Retriever M7]
+    F --> G[LLM / Responses API]
+    G --> H{Need Tool?}
+    H -- No --> I[Grounded Final Answer]
+    H -- Yes --> J[Function Calling M9]
+    J --> K[search_menu]
+    J --> L[check_availability]
+    J --> M[create_order]
+    K --> G
+    L --> G
+    M --> G
+    G --> I

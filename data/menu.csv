@@ -1,0 +1,13 @@
+name,category,price,taste,temperature,description,available
+Iced Latte,Coffee,25000,creamy; milky; mild,cold,Kopi espresso dengan susu yang lembut dan tidak terlalu pahit,True
+Cafe Latte,Coffee,24000,creamy; milky; mild,hot,Espresso dengan susu steamed dengan rasa lembut,True
+Americano,Coffee,22000,bold; bitter,cold,Kopi espresso dan air dengan rasa kopi lebih kuat,True
+Caramel Macchiato,Coffee,29000,sweet; creamy,cold,Minuman kopi susu dengan rasa caramel yang manis,True
+Cappuccino,Coffee,26000,creamy; balanced,hot,Espresso dengan steamed milk dan foam dengan rasa seimbang,True
+Mocha,Coffee,28000,sweet; chocolate,hot,Kopi dengan cokelat dan susu dengan rasa manis,True
+Chocolate Frappe,Non-Coffee,27000,sweet; chocolate; creamy,cold,Minuman cokelat dingin creamy tanpa kopi,True
+Matcha Latte,Non-Coffee,28000,earthy; creamy,cold,Matcha dengan susu creamy dan rasa earthy,True
+Hot Lemon Tea,Tea,18000,fresh; citrus,hot,Teh hangat dengan rasa lemon yang segar,True
+Iced Lemon Tea,Tea,18000,fresh; citrus; sweet,cold,Teh lemon dingin dengan rasa segar dan sedikit manis,True
+Iced Peach Tea,Tea,22000,sweet; fruity,cold,Teh dingin dengan rasa peach yang fruity,False
+Mineral Water,Other,10000,neutral,cold,Air mineral kemasan,True
